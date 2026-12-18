@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CutSafe – Pantoprazole 40 mg | Nexora Packaging Technologies</title>
+<meta name="description" content="CutSafe digital medicine information page by Nexora Packaging Technologies.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0B2D52; --teal:#00B4D8; --ice:#E6F6FF; --silver:#94A3B8;
+  --white:#fff; --line:#D3E6F2; --teal-dark:#007C97; --muted:#4A6178;
+  --shadow:0 2px 6px rgba(11,45,82,.06),0 12px 28px -12px rgba(11,45,82,.18);
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--navy);background:var(--ice);line-height:1.6;font-size:16px}
+a{color:var(--teal-dark)}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:4px}
+.wrap{max-width:960px;margin:0 auto;padding:0 18px}
+.na{color:var(--muted);font-style:italic}
+.mealpill{display:inline-block;background:var(--teal);color:var(--navy);font-weight:700;padding:10px 16px;border-radius:10px}
+
+/* header */
+header{background:var(--white);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+.bar{display:flex;align-items:center;gap:12px;padding:10px 0}
+.logo{width:40px;height:40px;flex:none;border-radius:10px;background:var(--navy);display:grid;place-items:center}
+.brand{line-height:1.15}
+.brand b{display:block;font-size:15px;letter-spacing:.14em;font-weight:800}
+.brand span{font-size:11px;color:var(--muted);letter-spacing:.04em}
+.cs{margin-left:auto;text-align:right;line-height:1.15}
+.cs b{display:inline-block;background:var(--teal);color:var(--navy);font-weight:800;font-size:13px;letter-spacing:.1em;padding:4px 10px;border-radius:999px}
+.cs span{display:block;font-size:11px;color:var(--muted);margin-top:3px}
+
+/* hero */
+.hero{padding:22px 0 8px}
+.id-card{background:var(--navy);color:var(--white);border-radius:22px 22px 22px 6px;padding:24px 22px 22px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.id-card::after{content:"";position:absolute;right:-50px;top:-50px;width:170px;height:170px;border-radius:50%;border:26px solid rgba(0,180,216,.22)}
+.kicker{font-size:13px;color:#BFE9F7;font-weight:500}
+.drug{font-size:clamp(38px,11vw,64px);line-height:1.02;font-weight:800;letter-spacing:-.02em;margin:6px 0 8px}
+.sub{font-size:17px;font-weight:600;color:#E6F6FF}
+.sub .ph{color:#BFE9F7}
+.purpose{margin-top:16px;padding-top:14px;border-top:1px solid rgba(255,255,255,.18);font-size:15px;color:#E6F6FF;max-width:56ch;position:relative;z-index:1}
+.purpose strong{display:block;font-size:13px;color:#BFE9F7;font-weight:600}
+.purpose .ph{color:#BFE9F7}
+
+.quick{display:grid;gap:12px;margin-top:14px}
+.q{background:var(--white);border-radius:16px;padding:16px 18px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.q h2{font-size:14px;color:var(--muted);font-weight:600;margin-bottom:8px}
+.meal{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.meal button{font:inherit;font-size:13px;font-weight:600;padding:10px 4px;border-radius:10px;border:1.5px solid var(--line);background:var(--ice);color:var(--muted);cursor:pointer;min-height:44px;transition:background .2s,color .2s,border-color .2s}
+.meal button[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:var(--navy)}
+.q .val{font-weight:700;font-size:17px}
+.expiry{border:2px solid var(--teal);background:linear-gradient(0deg,#fff,#fff)}
+.expiry .date{font-size:28px;font-weight:800;letter-spacing:-.01em}
+.status{display:inline-block;margin-top:6px;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--ice);color:var(--navy)}
+.status.ok{background:#D6F5E6;color:#0A5A36}.status.soon{background:#FFF0C7;color:#6B4700}.status.bad{background:#FFD9D9;color:#8A1212}
+.mfg-line{font-size:14px;color:var(--muted);margin-top:4px}
+
+/* nav */
+nav{margin:20px 0 4px;display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}
+nav a{flex:none;text-decoration:none;font-size:14px;font-weight:600;padding:8px 14px;border-radius:999px;background:var(--white);border:1px solid var(--line);color:var(--navy);min-height:40px;display:flex;align-items:center}
+nav a:hover{border-color:var(--teal)}
+
+/* sections */
+section{padding:26px 0 4px}
+section>h2{font-size:22px;font-weight:800;letter-spacing:-.01em;margin-bottom:4px}
+section>p.lead{color:var(--muted);font-size:14px;margin-bottom:14px;max-width:62ch}
+.warn{display:flex;gap:10px;background:#FFF8E1;border:1px solid #F0D98A;border-radius:12px;padding:12px 14px;font-size:14px;color:#5C4300;margin-bottom:14px}
+.grid{display:grid;gap:12px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:16px 18px;box-shadow:var(--shadow)}
+.field dt{font-size:13px;color:var(--muted);font-weight:600}
+.field dd{font-weight:600;margin-top:2px;overflow-wrap:anywhere}
+.fields{display:grid;gap:14px}
+.info h3{font-size:17px;display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.info h3 svg{flex:none}
+.info p{font-size:15px}
+.info.safety{border-left:5px solid var(--teal);border-radius:6px 16px 16px 6px}
+
+/* cutsafe */
+.tech{background:var(--white);border:1px solid var(--line);border-radius:22px;padding:20px;box-shadow:var(--shadow)}
+.tech p{max-width:62ch;margin-bottom:16px}
+.strip{width:100%;height:auto;display:block}
+.cap{font-size:13px;color:var(--muted);margin-top:8px}
+
+.disclaimer{margin-top:26px;background:var(--navy);color:#E6F6FF;border-radius:16px;padding:18px 20px;font-size:14px}
+.disclaimer b{color:var(--white)}
+
+footer{margin-top:30px;background:var(--navy);color:#CFE3F1;padding:28px 0 34px;font-size:14px}
+footer .wrap{display:grid;gap:14px}
+footer b{color:var(--white);font-size:16px}
+footer .tag{color:var(--teal);font-weight:700}
+footer small{color:var(--silver)}
+
+@media(min-width:640px){
+  .quick{grid-template-columns:1.2fr 1fr 1fr}
+  .quick .wide{grid-column:span 3}
+  .fields{grid-template-columns:repeat(2,1fr)}
+  .grid.two{grid-template-columns:repeat(2,1fr)}
+  footer .wrap{grid-template-columns:2fr 1fr;align-items:end}
+}
+@media(min-width:900px){.fields.three{grid-template-columns:repeat(3,1fr)}}
+@media(prefers-reduced-motion:no-preference){
+  .id-card{animation:rise .6s ease-out both}
+  @keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <!-- Replace this placeholder with the Nexora logo (e.g. <img src="nexora-logo.svg" alt="Nexora logo">) -->
+    <div class="logo" role="img" aria-label="Nexora logo placeholder">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#00B4D8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20V4l14 16V4"/></svg>
+    </div>
+    <div class="brand"><b>NEXORA</b><span>Packaging Technologies</span></div>
+    <div class="cs"><b>CUTSAFE</b><span>Smart Packaging. Safer Medicines.</span></div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- ============ MEDICINE OVERVIEW ============ -->
+  <div class="hero">
+    <div class="id-card">
+      <div class="kicker">CutSafe digital medicine information</div>
+      <h1 class="drug" id="drugName">Pantoprazole</h1>
+      <div class="sub"><span id="strength">40 mg</span> &nbsp;|&nbsp; <span id="form">Gastro-resistant tablet (delayed-release)</span></div>
+      <div class="purpose">
+        <strong>Intended purpose</strong>
+        <span>Reduces stomach acid production. Used in the treatment of acid-related conditions such as gastroesophageal reflux disease (GERD) and erosive oesophagitis.</span>
+      </div>
+    </div>
+
+    <div class="quick">
+      <div class="q">
+        <h2>Take this medicine</h2>
+        <div class="mealpill">With or without food</div>
+        <p class="mfg-line">Dosage timing: <span>Follow the prescribed schedule</span></p>
+      </div>
+      <div class="q">
+        <h2>Batch number</h2>
+        <div class="val"><span class="na">Demo data – not assigned</span></div>
+        <p class="mfg-line">Manufactured: <span class="na">Not assigned</span></p>
+      </div>
+      <!-- Set data-expiry to YYYY-MM-DD to show a live validity badge -->
+      <div class="q expiry" id="expiryBox" data-expiry="">
+        <h2>Expiry date</h2>
+        <div class="date"><span class="na" id="expiryText">Not assigned</span></div>
+        <span class="status" id="expiryStatus">Date not assigned</span>
+      </div>
+    </div>
+  </div>
+
+  <nav aria-label="Page sections">
+    <a href="#how">How to take it</a>
+    <a href="#batch">Batch information</a>
+    <a href="#info">Medicine information</a>
+    <a href="#cutsafe">About CutSafe</a>
+  </nav>
+
+  <!-- ============ HOW TO TAKE ============ -->
+  <section id="how">
+    <h2>How to take this medicine</h2>
+    <p class="lead">Follow your prescription and the approved product information.</p>
+    <div class="warn" role="note">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8A6100" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;margin-top:3px"><path d="M12 3l10 18H2L12 3z"/><path d="M12 10v5M12 18h.01"/></svg>
+      <span>Batch and manufacturer details in this prototype are demo data and have not been assigned.</span>
+    </div>
+    <div class="card">
+      <dl class="fields">
+        <div class="field"><dt>Recommended dosage</dt><dd><span>As prescribed by the physician. The 40 mg strength does not mean every patient should take one tablet daily.</span></dd></div>
+        <div class="field"><dt>Route of administration</dt><dd><span>Oral</span></dd></div>
+        <div class="field"><dt>When to take</dt><dd><span>With or without food, according to the prescribed instructions.</span></dd></div>
+        <div class="field"><dt>Timing</dt><dd><span>Follow the prescribed schedule.</span></dd></div>
+        <div class="field"><dt>Method of administration</dt><dd><span>Swallow the tablet whole with water. Do not crush, chew or split the tablet.</span></dd></div>
+        <div class="field"><dt>Special instructions</dt><dd><span>Do not break the tablet. CutSafe refers to detaching the packaging portions, not dividing the medicine itself.</span></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ============ BATCH ============ -->
+  <section id="batch">
+    <h2>Product &amp; batch information</h2>
+    <p class="lead">Traceability details for the pack this QR code was printed on.</p>
+    <div class="card">
+      <dl class="fields three">
+        <div class="field"><dt>Batch number</dt><dd><span class="na">Demo data – not assigned</span></dd></div>
+        <div class="field"><dt>Manufacturing date</dt><dd><span class="na">Not assigned</span></dd></div>
+        <div class="field"><dt>Expiry date</dt><dd style="font-size:18px;font-weight:800"><span class="na">Not assigned</span></dd></div>
+        <div class="field"><dt>Manufacturer</dt><dd><span class="na">Not assigned</span></dd></div>
+        <div class="field"><dt>Manufacturing address</dt><dd><span class="na">Not assigned</span></dd></div>
+        <div class="field"><dt>Manufacturing licence number</dt><dd><span class="na">Not assigned</span></dd></div>
+        <div class="field"><dt>Supplier / distributor</dt><dd><span class="na">Not assigned</span></dd></div>
+        <div class="field"><dt>Supplier address</dt><dd><span class="na">Not assigned</span></dd></div>
+        <div class="field"><dt>Product identification code</dt><dd><span>CUTSAFE-PANTO-40-DEMO</span></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ============ INFO CARDS ============ -->
+  <section id="info">
+    <h2>Additional medicine information</h2>
+    <p class="lead">Reference information for Pantoprazole 40 mg. Always follow your healthcare professional's advice.</p>
+    <div class="grid two">
+      <article class="card info">
+        <h3><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#00B4D8" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v.01M12 11v5"/></svg>What is this medicine used for?</h3>
+        <p>Pantoprazole is used to treat acid-related conditions, including gastroesophageal reflux disease (GERD), erosive oesophagitis and certain conditions involving excessive stomach acid production.</p>
+      </article>
+      <article class="card info">
+        <h3><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#00B4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h4l3-7 3 14 3-7h3"/></svg>How does it work?</h3>
+        <p>Pantoprazole belongs to a group of medicines called proton pump inhibitors (PPIs). It blocks the H⁺/K⁺-ATPase enzyme system in the stomach's parietal cells, reducing the final step of gastric acid secretion.</p>
+      </article>
+      <article class="card info">
+        <h3><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#00B4D8" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8v8M8 12h8"/></svg>Possible side effects</h3>
+        <p>Commonly reported side effects include headache, diarrhoea, nausea, abdominal pain, vomiting, flatulence and dizziness. Contact a healthcare professional if symptoms are persistent or severe.</p>
+      </article>
+      <article class="card info">
+        <h3><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#00B4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z"/></svg>Precautions and warnings</h3>
+        <p>Inform your healthcare professional about existing medical conditions, allergies and other medicines being taken. Long-term use may be associated with low magnesium levels, vitamin B12 deficiency, certain infections and increased fracture risk. Use under medical supervision.</p>
+      </article>
+      <article class="card info">
+        <h3><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#00B4D8" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M14 4a4 4 0 0 0-4 4v8.5a3 3 0 1 0 4 0V8a4 4 0 0 0 0-4z" transform="translate(-2 0)"/></svg>Storage conditions</h3>
+        <p>Store according to the approved product label. Keep in the original packaging, protect from excessive heat and moisture, and keep out of reach of children.</p>
+      </article>
+      <article class="card info">
+        <h3><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#00B4D8" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Missed dose instructions</h3>
+        <p>Take the missed dose when remembered unless it is nearly time for the next dose. If it is nearly time for the next dose, skip the missed dose. Do not take a double dose.</p>
+      </article>
+      <article class="card info safety" style="grid-column:1/-1">
+        <h3><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#00B4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l10 18H2L12 3z"/><path d="M12 10v5M12 18h.01"/></svg>Important safety information</h3>
+        <p>Do not crush, chew or split the tablet. Inform your doctor or pharmacist about all medicines being taken because pantoprazole may interact with certain medicines.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ CUTSAFE ============ -->
+  <section id="cutsafe">
+    <h2>About CutSafe</h2>
+    <div class="tech">
+      <p>CutSafe is an innovative pharmaceutical packaging solution developed by Nexora Packaging Technologies. Designed to retain essential medicine identification and traceability information on individual detachable packaging portions, CutSafe aims to improve medicine identification and reduce confusion when pharmaceutical strips are divided.</p>
+      <svg class="strip" viewBox="0 0 640 170" role="img" aria-label="Illustration of a medicine strip divided into three portions, each carrying the drug name, batch and expiry">
+        <rect x="6" y="20" width="628" height="130" rx="14" fill="#E6F6FF" stroke="#94A3B8" stroke-width="1.5"/>
+        <g stroke="#00B4D8" stroke-width="2.5" stroke-dasharray="7 6"><line x1="215" y1="8" x2="215" y2="162"/><line x1="425" y1="8" x2="425" y2="162"/></g>
+        <g fill="#fff" stroke="#94A3B8"><circle cx="60" cy="60" r="20"/><circle cx="270" cy="60" r="20"/><circle cx="480" cy="60" r="20"/></g>
+        <g font-family="Plus Jakarta Sans,system-ui,sans-serif" fill="#0B2D52">
+          <g font-size="13" font-weight="800"><text x="22" y="108">Pantoprazole</text><text x="232" y="108">Pantoprazole</text><text x="442" y="108">Pantoprazole</text></g>
+          <g font-size="11" fill="#4A6178"><text x="22" y="126">Batch · Exp</text><text x="232" y="126">Batch · Exp</text><text x="442" y="126">Batch · Exp</text></g>
+          <g font-size="11" font-weight="700" fill="#007C97"><text x="22" y="141">Each portion keeps its details</text></g>
+        </g>
+        <g font-size="16" fill="#00B4D8" font-family="sans-serif"><text x="208" y="168">&#9986;</text><text x="418" y="168">&#9986;</text></g>
+      </svg>
+      <p class="cap">Illustration only. Cut along the dashed lines and every portion still shows the medicine name, batch and expiry.</p>
+    </div>
+  </section>
+
+  <div class="disclaimer" role="note">
+    <b>Disclaimer.</b> The information provided on this page is intended for medicine identification and reference purposes. Always follow your healthcare professional's prescription and the approved product instructions. This digital information page does not replace professional medical advice.
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <b>Nexora Packaging Technologies</b><br>
+      <span class="tag">Making Every Molecule Matter.</span><br>
+      CutSafe – Smart Pharmaceutical Packaging<br>
+      Contact: <span class="na">Contact details not assigned</span>
+    </div>
+    <small>&copy; <span id="yr">2026</span> Nexora Packaging Technologies. All rights reserved.</small>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // Expiry badge: fill data-expiry="YYYY-MM-DD" on #expiryBox to activate
+  var box=document.getElementById('expiryBox');
+  var iso=box.getAttribute('data-expiry');
+  if(iso){
+    var d=new Date(iso+'T00:00:00');
+    if(!isNaN(d)){
+      var t=document.getElementById('expiryText');
+      t.className='';
+      t.textContent=('0'+d.getDate()).slice(-2)+'/'+('0'+(d.getMonth()+1)).slice(-2)+'/'+d.getFullYear();
+      var days=Math.ceil((d-new Date())/864e5), s=document.getElementById('expiryStatus');
+      if(days<0){s.textContent='Expired. Do not use.';s.className='status bad'}
+      else if(days<=90){s.textContent='Expires in '+days+' days';s.className='status soon'}
+      else{s.textContent='Within expiry date';s.className='status ok'}
+    }
+  }
+  document.getElementById('yr').textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
